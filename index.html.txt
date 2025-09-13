@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Age Calculator</h1>
+        <div class="calculator-form">
+            <h2>Enter Your Date of Birth</h2>
+            <div class="input-group">
+                <div class="input-field">
+                    <label for="day">Day</label>
+                    <input type="number" id="day" min="1" max="31" placeholder="DD">
+                </div>
+                <div class="input-field">
+                    <label for="month">Month</label>
+                    <input type="number" id="month" min="1" max="12" placeholder="MM">
+                </div>
+                <div class="input-field">
+                    <label for="year">Year</label>
+                    <input type="number" id="year" min="1900" max="2024" placeholder="YYYY">
+                </div>
+            </div>
+            <button id="calculateBtn" onclick="calculateAge()">Calculate Age</button>
+            <div id="error-message" class="error-message"></div>
+        </div>
+        
+        <div id="result" class="result-container">
+            <h2>Your Age</h2>
+            <div class="age-display">
+                <div class="age-item">
+                    <span id="years" class="age-number">0</span>
+                    <span class="age-label">Years</span>
+                </div>
+                <div class="age-item">
+                    <span id="months" class="age-number">0</span>
+                    <span class="age-label">Months</span>
+                </div>
+                <div class="age-item">
+                    <span id="days" class="age-number">0</span>
+                    <span class="age-label">Days</span>
+                </div>
+            </div>
+            <div id="additional-info" class="additional-info">
+                <p>You have been alive for <span id="totalDays">0</span> days!</p>
+                <p>Your next birthday is in <span id="nextBirthday">0</span> days.</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
